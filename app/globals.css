@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+  --app-background: #fef7ff;
+  --shader-wash: rgb(254 247 255 / 24%);
+  --shader-tint: rgb(103 80 164 / 6%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --app-background: #141218;
+    --shader-wash: rgb(20 18 24 / 24%);
+    --shader-tint: rgb(208 188 255 / 6%);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--app-background);
+  -webkit-font-smoothing: antialiased;
+}
